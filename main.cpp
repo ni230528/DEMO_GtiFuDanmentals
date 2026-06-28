@@ -1,1 +1,1 @@
-int sum(); //sum
+int sum_function(); //sum
